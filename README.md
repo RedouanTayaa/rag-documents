@@ -19,7 +19,7 @@ flowchart TD
     F[👤 Question utilisateur] --> G[embedder.py\nVectorisation\nde la question]
     G --> H[retriever.py\nRecherche sémantique\nTop-3 chunks]
     E --> H
-    H --> I[generator.py\nClaude Sonnet\nPrompt + contexte]
+    H --> I[generator.py\nMistral AI\nPrompt + contexte]
     I --> J[💬 Réponse\navec citations sources]
 
     style A fill:#f0f4ff,stroke:#4a6fa5
