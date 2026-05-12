@@ -1,0 +1,22 @@
+[project]
+name = "rag-documents"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+dependencies = [
+    "mistral",
+    "langchain",
+    "langchain-community",
+    "chromadb",
+    "sentence-transformers",
+    "pypdf",
+    "python-dotenv",
+    "langchain-core>=1.4.0",
+    "langchain-text-splitters>=1.1.2",
+    "langchain-mistralai>=1.1.4",
+    "mistralai>=2.4.5",
+    "langchain-chroma>=1.1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
