@@ -36,7 +36,7 @@ flowchart TD
 
 ## 🚀 Installation en 5 minutes
 
-\```bash
+```bash
 # 1. Clone le projet
 git clone https://github.com/RedouanTayaa/rag-documents.git
 
@@ -48,21 +48,21 @@ uv sync
 # 3. Configure les clés API
 cp .env.example .env
 # Édite .env avec tes clés et ton modèle Mistral
-\```
+```
 
 ## 📖 Usage
 
-\```bash
+```bash
 # Indexer tes documents (à faire une seule fois)
 python main.py ingerer
 
 # Poser une question
 python main.py "Quelle est la conclusion du document X ?"
-\```
+```
 
 ## 📁 Structure du projet
 
-\```
+```
 rag-documents/
 ├── src/rag/
 │   ├── loader.py       # Chargement PDF & Markdown
@@ -73,13 +73,13 @@ rag-documents/
 ├── documents/          # Tes fichiers à interroger
 ├── main.py             # Point d'entrée CLI
 └── pyproject.toml
-\```
+```
 
 ## 🔑 Variables d'environnement
 
 Crée un fichier `.env` à la racine :
 
-\```
+```
 MISTRAL_API_KEY=...
 MISTRAL_MODEL=...
-\```
+```
